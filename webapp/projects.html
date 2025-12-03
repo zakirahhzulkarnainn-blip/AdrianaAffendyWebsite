@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projects | Nurul Adriana Affendy</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    <link rel="stylesheet" href="css/animations.css">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo">Adriana</div>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" class="active">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+                <div class="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Projects Header -->
+    <section id="projects-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>My Projects</h1>
+                <p>Explore my journey through innovative solutions and creative implementations</p>
+                <div class="project-stats animated-stats">
+                    <div class="stat stat-animated">
+                        <span class="number" data-target="4">0</span>
+                        <span class="label">Total Projects</span>
+                    </div>
+                    <div class="stat stat-animated">
+                        <span class="number" data-target="3">0</span>
+                        <span class="label">Completed</span>
+                    </div>
+                    <div class="stat stat-animated">
+                        <span class="number" data-target="1">0</span>
+                        <span class="label">Upcoming</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Filter -->
+    <section id="projects-filter">
+        <div class="container">
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">All Projects</button>
+                <button class="filter-btn" data-filter="web">Web Development</button>
+                <button class="filter-btn" data-filter="uiux">UI/UX Design</button>
+                <button class="filter-btn" data-filter="database">Database Systems</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Grid -->
+    <section id="projects-grid">
+        <div class="container">
+            <div class="projects-container">
+                <!-- Project 1 - GODeli -->
+                <div class="project-card" data-category="database">
+                    <div class="project-image">
+                        <img src="images/projects1.png" alt="GODeli - Sandwich Order System" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#godeli-details" class="view-details">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-badge">Database & Algorithms</div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">C++ Application</span>
+                        <h3>GODeli - Sandwich Order System</h3>
+                        <p>A comprehensive food ordering system simulation built with C++ implementing data structures and algorithms.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">C++</span>
+                            <span class="tech-tag">Data Structures</span>
+                            <span class="tech-tag">Algorithms</span>
+                        </div>
+                        <div class="project-meta">
+                            <span><i class="far fa-calendar"></i> 2023</span>
+                            <span><i class="far fa-clock"></i> 3 months</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 - ART App -->
+                <div class="project-card" data-category="uiux">
+                    <div class="project-image">
+                        <img src="images/projects2.png" alt="Autonomous Rail Rapid Transit App" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#art-details" class="view-details">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-badge">UI/UX Design</div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Mobile Application</span>
+                        <h3>Autonomous Rail Rapid Transit App</h3>
+                        <p>User-friendly mobile interface for train route searching, schedule viewing, and ticket purchasing.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">Figma</span>
+                            <span class="tech-tag">UI/UX Design</span>
+                            <span class="tech-tag">Prototyping</span>
+                        </div>
+                        <div class="project-meta">
+                            <span><i class="far fa-calendar"></i> 2023</span>
+                            <span><i class="far fa-clock"></i> 2 months</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 - ZoomRentals -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <img src="images/projects3.png" alt="ZoomRentals Vehicle Management System" loading="lazy">
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#zoomrentals-details" class="view-details">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-badge">Full Stack Web</div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category">Web Application</span>
+                        <h3>ZoomRentals Vehicle Management</h3>
+                        <p>Comprehensive vehicle rental platform with customer bookings, staff management, and payment processing.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">MySQL</span>
+                            <span class="tech-tag">HTML/CSS</span>
+                        </div>
+                        <div class="project-meta">
+                            <span><i class="far fa-calendar"></i> 2023</span>
+                            <span><i class="far fa-clock"></i> 4 months</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 - RinErin Cookies (Upcoming) -->
+                <div class="project-card" data-category="web">
+                    <div class="project-image">
+                        <div class="project-placeholder upcoming-project">
+                            <i class="fas fa-cookie-bite"></i>
+                            <span>RinErin Cookies</span>
+                            <div class="upcoming-badge">Coming Soon</div>
+                        </div>
+                        <div class="project-overlay">
+                            <div class="project-links">
+                                <a href="#rinerin-details" class="view-details">View Details</a>
+                            </div>
+                        </div>
+                        <div class="project-badge upcoming">Upcoming Project</div>
+                    </div>
+                    <div class="project-content">
+                        <span class="project-category upcoming-category">E-Commerce Web App</span>
+                        <h3>RinErin Cookies</h3>
+                        <p>Homemade Cookies & Treats — Freshly Baked. Order from our selection of 8 signature cookie packs — perfect for gifts, events, or a sweet treat at home.</p>
+                        <div class="project-tech">
+                            <span class="tech-tag">React</span>
+                            <span class="tech-tag">Node.js</span>
+                            <span class="tech-tag">MongoDB</span>
+                            <span class="tech-tag">E-commerce</span>
+                        </div>
+                        <div class="project-meta">
+                            <span><i class="far fa-calendar"></i> 2024</span>
+                            <span><i class="far fa-clock"></i> In Development</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Project Details Sections -->
+    <section id="project-details">
+        <div class="container">
+            <!-- GODeli Details -->
+            <div class="project-detail-section" id="godeli-details">
+                <div class="detail-header">
+                    <div class="detail-breadcrumb">
+                        <a href="#projects-grid">Projects</a> / <span>GODeli</span>
+                    </div>
+                    <h2>GODeli - Sandwich Order System</h2>
+                    <div class="detail-meta">
+                        <span class="project-type">C++ Application</span>
+                        <span class="project-year">2023</span>
+                        <span class="project-duration">3 Months</span>
+                    </div>
+                </div>
+
+                <div class="detail-content">
+                    <div class="detail-image">
+                        <img src="images/projects1.png" alt="GODeli Project Details" loading="lazy">
+                    </div>
+                    
+                    <div class="detail-info">
+                        <div class="detail-overview">
+                            <h3>Project Overview</h3>
+                            <p>A C++ program simulating a real-world food ordering system with payment and delivery logic. This project strengthened my understanding of data structures and algorithms.</p>
+                        </div>
+
+                        <div class="detail-features">
+                            <h4>Key Features</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-shopping-cart"></i>
+                                    <span>Order Management</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-credit-card"></i>
+                                    <span>Payment Processing</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-truck"></i>
+                                    <span>Delivery Tracking</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-utensils"></i>
+                                    <span>Menu Management</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-technologies">
+                            <h4>Technologies Used</h4>
+                            <div class="tech-stack">
+                                <div class="tech-item">
+                                    <span class="tech-name">C++</span>
+                                    <span class="tech-role">Programming Language</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Data Structures</span>
+                                    <span class="tech-role">Stacks, Queues, Linked Lists</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Algorithms</span>
+                                    <span class="tech-role">Search & Sort</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Visual Studio Code</span>
+                                    <span class="tech-role">Development Environment</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-challenges">
+                            <h4>Key Learnings</h4>
+                            <p>This project enhanced my understanding of how stacks, queues, and linked lists can be applied to real-world systems. It also honed my algorithmic thinking through search and sort implementations.</p>
+                        </div>
+
+                        <div class="detail-actions">
+                            <a href="#" class="btn btn-primary">
+                                <i class="fab fa-github"></i>
+                                View Code
+                            </a>
+                            <a href="#" class="btn btn-secondary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ART App Details -->
+            <div class="project-detail-section" id="art-details">
+                <div class="detail-header">
+                    <div class="detail-breadcrumb">
+                        <a href="#projects-grid">Projects</a> / <span>ART App</span>
+                    </div>
+                    <h2>Autonomous Rail Rapid Transit App</h2>
+                    <div class="detail-meta">
+                        <span class="project-type">UI/UX Design</span>
+                        <span class="project-year">2023</span>
+                        <span class="project-duration">2 Months</span>
+                    </div>
+                </div>
+
+                <div class="detail-content">
+                    <div class="detail-image">
+                        <img src="images/projects2.png" alt="ART App Project Details" loading="lazy">
+                    </div>
+                    
+                    <div class="detail-info">
+                        <div class="detail-overview">
+                            <h3>Project Overview</h3>
+                            <p>The ART app was designed to provide a user-friendly mobile interface for searching train routes, viewing schedules, and purchasing tickets for the ART system in Sarawak.</p>
+                        </div>
+
+                        <div class="detail-features">
+                            <h4>Key Features</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-route"></i>
+                                    <span>Route Planning</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="far fa-clock"></i>
+                                    <span>Schedule Viewing</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-ticket-alt"></i>
+                                    <span>Ticket Purchase</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-wallet"></i>
+                                    <span>Multiple Payments</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-technologies">
+                            <h4>Technologies Used</h4>
+                            <div class="tech-stack">
+                                <div class="tech-item">
+                                    <span class="tech-name">Figma</span>
+                                    <span class="tech-role">Design & Prototyping</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">UI/UX Principles</span>
+                                    <span class="tech-role">User-Centered Design</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Prototyping</span>
+                                    <span class="tech-role">Interactive Mockups</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Usability Testing</span>
+                                    <span class="tech-role">User Feedback</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-challenges">
+                            <h4>Key Learnings</h4>
+                            <p>The project emphasized usability testing and iterative design to ensure accessibility for users of different ages and technical proficiencies. Applied System Usability Scale (SUS) to measure user satisfaction and identify areas for improvement.</p>
+                        </div>
+
+                        <div class="detail-role">
+                            <h4>My Role</h4>
+                            <p>UI/UX designer and usability tester, focusing on creating interactive and engaging content.</p>
+                        </div>
+
+                        <div class="detail-actions">
+                            <a href="#" class="btn btn-primary">
+                                <i class="fab fa-figma"></i>
+                                View Prototype
+                            </a>
+                            <a href="#" class="btn btn-secondary">
+                                <i class="fas fa-file-pdf"></i>
+                                Case Study
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ZoomRentals Details -->
+            <div class="project-detail-section" id="zoomrentals-details">
+                <div class="detail-header">
+                    <div class="detail-breadcrumb">
+                        <a href="#projects-grid">Projects</a> / <span>ZoomRentals</span>
+                    </div>
+                    <h2>ZoomRentals Vehicle Management System</h2>
+                    <div class="detail-meta">
+                        <span class="project-type">Web Application</span>
+                        <span class="project-year">2023</span>
+                        <span class="project-duration">4 Months</span>
+                    </div>
+                </div>
+
+                <div class="detail-content">
+                    <div class="detail-image">
+                        <img src="images/projects3.png" alt="ZoomRentals Project Details" loading="lazy">
+                    </div>
+                    
+                    <div class="detail-info">
+                        <div class="detail-overview">
+                            <h3>Project Overview</h3>
+                            <p>A comprehensive vehicle rental management platform designed to streamline customer bookings, staff inspections, payments, and promotions.</p>
+                        </div>
+
+                        <div class="detail-features">
+                            <h4>Key Features</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-users"></i>
+                                    <span>Customer Management</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-car"></i>
+                                    <span>Vehicle Inventory</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="far fa-calendar-check"></i>
+                                    <span>Booking System</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-user-cog"></i>
+                                    <span>Staff Management</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-technologies">
+                            <h4>Technologies Used</h4>
+                            <div class="tech-stack">
+                                <div class="tech-item">
+                                    <span class="tech-name">PHP</span>
+                                    <span class="tech-role">Backend Development</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">MySQL</span>
+                                    <span class="tech-role">Database Management</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">HTML/CSS</span>
+                                    <span class="tech-role">Frontend Development</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">PHPMyAdmin</span>
+                                    <span class="tech-role">Database Administration</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-challenges">
+                            <h4>Key Learnings</h4>
+                            <p>The project focused on applying database concepts and normalization to build a robust relational schema, ensuring data integrity and efficient operations. Designed and implemented a CRUD interface for staff records with secure data entry and real-time updates.</p>
+                        </div>
+
+                        <div class="detail-actions">
+                            <a href="#" class="btn btn-primary">
+                                <i class="fab fa-github"></i>
+                                View Code
+                            </a>
+                            <a href="#" class="btn btn-secondary">
+                                <i class="fas fa-external-link-alt"></i>
+                                Live Demo
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RinErin Cookies Details -->
+            <div class="project-detail-section" id="rinerin-details">
+                <div class="detail-header">
+                    <div class="detail-breadcrumb">
+                        <a href="#projects-grid">Projects</a> / <span>RinErin Cookies</span>
+                    </div>
+                    <h2>RinErin Cookies - E-commerce Web Application</h2>
+                    <div class="detail-meta">
+                        <span class="project-type upcoming">Upcoming Project</span>
+                        <span class="project-year">2024</span>
+                        <span class="project-duration">In Development</span>
+                    </div>
+                </div>
+
+                <div class="detail-content">
+                    <div class="detail-image upcoming-image">
+                        <div class="upcoming-project-large">
+                            <i class="fas fa-cookie-bite"></i>
+                            <div class="upcoming-text">
+                                <h3>RinErin Cookies</h3>
+                                <p>Homemade Cookies & Treats</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="detail-info">
+                        <div class="detail-overview">
+                            <h3>Project Overview</h3>
+                            <p>An upcoming e-commerce web application for RinErin Cookies, a homemade cookie business offering freshly baked treats. The platform will feature 8 signature cookie packs perfect for gifts, events, or personal enjoyment.</p>
+                        </div>
+
+                        <div class="detail-features">
+                            <h4>Planned Features</h4>
+                            <div class="features-grid">
+                                <div class="feature-item">
+                                    <i class="fas fa-shopping-bag"></i>
+                                    <span>Online Store</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-box-open"></i>
+                                    <span>8 Signature Packs</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-gift"></i>
+                                    <span>Gift Options</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-truck"></i>
+                                    <span>Delivery System</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-calendar-alt"></i>
+                                    <span>Event Orders</span>
+                                </div>
+                                <div class="feature-item">
+                                    <i class="fas fa-credit-card"></i>
+                                    <span>Secure Payments</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-technologies">
+                            <h4>Planned Technologies</h4>
+                            <div class="tech-stack">
+                                <div class="tech-item">
+                                    <span class="tech-name">React.js</span>
+                                    <span class="tech-role">Frontend Framework</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Node.js</span>
+                                    <span class="tech-role">Backend Server</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">MongoDB</span>
+                                    <span class="tech-role">Database</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Stripe API</span>
+                                    <span class="tech-role">Payment Processing</span>
+                                </div>
+                                <div class="tech-item">
+                                    <span class="tech-name">Cloudinary</span>
+                                    <span class="tech-role">Image Management</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="detail-challenges">
+                            <h4>Project Goals</h4>
+                            <p>This project aims to create a user-friendly e-commerce platform that showcases homemade cookies in an appealing way, making it easy for customers to browse, select, and order their favorite treats. The focus will be on creating an intuitive shopping experience with clear product presentation and seamless checkout process.</p>
+                        </div>
+
+                        <div class="detail-target">
+                            <h4>Target Audience</h4>
+                            <p>• Individuals looking for homemade treats<br>
+                               • People searching for gift options<br>
+                               • Event organizers needing catering<br>
+                               • Cookie enthusiasts wanting fresh baked goods</p>
+                        </div>
+
+                        <div class="detail-actions">
+                            <div class="upcoming-notice">
+                                <i class="fas fa-clock"></i>
+                                <p>This project is currently in the planning and development phase. Check back soon for updates!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section id="projects-cta">
+        <div class="container">
+            <div class="cta-content">
+                <h2>Have a project in mind?</h2>
+                <p>I'm always interested in new challenges and opportunities to create amazing digital experiences.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Get In Touch</a>
+                    <a href="about.html" class="btn btn-secondary">Learn More About Me</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <div class="logo">Adriana Affendy</div>
+                    <p>Multimedia Computing Student</p>
+                    <p>UNIMAS</p>
+                </div>
+                <div class="social-links">
+                    <a href="https://www.linkedin.com/in/adriana-affendy-4bb95b178" target="_blank"><i class="fab fa-linkedin"></i></a>
+                    <a href="https://github.com/sohinsaek" target="_blank"><i class="fab fa-github"></i></a>
+                    <a href="https://github.com/account" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="https://www.instagram.com/adrianafndyy/?hl=en" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2023 Nurul Adriana Affendy. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/projects.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/filter-projects.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script src="js/scroll-effects.js"></script>
+    <script src="js/cookie-consent.js"></script>
+    <!-- Add this new JavaScript file for project stats animation -->
+    <script src="js/project-stats-animation.js"></script>
+</body>
+</html>
